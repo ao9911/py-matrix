@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "py-matrix"
+version = "0.0.1"
+description = "Python components for go-matrix"
+readme = "README.md"
+requires-python = ">=3.9"
+
+[tool.setuptools]
+packages = ["py_matrix", "py_matrix.log"]
+package-dir = {py_matrix = "."}
