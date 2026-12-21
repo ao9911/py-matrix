@@ -9,3 +9,4 @@ dist/
 *.log
 *.log.gz
 .DS_Store
+AGENTS.md

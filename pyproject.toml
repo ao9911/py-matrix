@@ -9,6 +9,27 @@ description = "Python components for go-matrix"
 readme = "README.md"
 requires-python = ">=3.9"
 
+[project.optional-dependencies]
+http = [
+    "fastapi>=0.100",
+    "httpx[http2]>=0.27",
+    "hypercorn>=0.17.3",
+    "opentelemetry-api>=1.20",
+]
+grpc = [
+    "grpcio>=1.62",
+    "grpcio-health-checking>=1.62",
+    "grpcio-reflection>=1.62",
+    "opentelemetry-api>=1.30",
+]
+
 [tool.setuptools]
-packages = ["py_matrix", "py_matrix.log"]
+packages = [
+    "py_matrix",
+    "py_matrix.log",
+    "py_matrix.transport",
+    "py_matrix.transport.httpclient",
+    "py_matrix.transport.httpserver",
+    "py_matrix.transport.grpc",
+]
 package-dir = {py_matrix = "."}
